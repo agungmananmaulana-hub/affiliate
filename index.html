@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Affiliate Dashboard</title>
+  <style>
+    body { font-family: Arial; padding: 20px; background: #111; color: #fff; }
+    button { padding: 12px; margin: 5px; border: none; border-radius: 10px; background: orange; font-weight: bold; }
+    input { padding: 12px; width: 100%; margin-top: 10px; border-radius: 8px; border: none; }
+    .box { margin-top: 20px; padding: 15px; background: #222; border-radius: 10px; }
+  </style>
+</head>
+
+<body>
+
+<h2>🔥 Shopee Affiliate Dashboard</h2>
+
+<button onclick="produk()">🔥 Cari Produk Viral</button>
+
+<br><br>
+
+<input id="link" placeholder="Masukkan link Shopee...">
+<button onclick="konten()">✍️ Buat Konten</button>
+
+<div class="box" id="hasil"></div>
+
+<script>
+function produk(){
+  let data = [
+    {nama:"Rak Dapur Tempel", harga:"20rb"},
+    {nama:"Blender Mini", harga:"30rb"},
+    {nama:"Lampu LED Sensor", harga:"15rb"}
+  ];
+  
+  let p = data[Math.floor(Math.random()*data.length)];
+  
+  document.getElementById("hasil").innerHTML =
+  "<b>Produk:</b> " + p.nama +
+  "<br><b>Harga:</b> " + p.harga +
+  "<br><br><b>Hook:</b> Ini cuma segini harganya?! 😳🔥" +
+  "<br><br><b>Caption:</b> Murah tapi kepake banget tiap hari 😭🔥" +
+  "<br><br><b>Hashtag:</b> #racunshopee #barangviral #murah";
+}
+
+function konten(){
+  let link = document.getElementById("link").value;
+  
+  document.getElementById("hasil").innerHTML =
+  "<b>Link:</b> " + link +
+  "<br><br><b>Hook:</b> Gila sih ini murah banget 😳" +
+  "<br><br><b>Caption:</b> Baru nemu barang sekeren ini 😭🔥" +
+  "<br><br><b>Hashtag:</b> #fyp #shopeehaul #racunshopee";
+}
+</script>
+
+</body>
+</html>
